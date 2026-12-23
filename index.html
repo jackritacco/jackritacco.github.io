@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jack Ritacco portfolio</title>
+<meta name="description" content="Power BI portfolio of Jack Ritacco: three live reports and a set of World Baseball Classic dashboard posters.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#1d1a1a;font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+h1,h2{font-stretch:80%;font-weight:750;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,52px)}h2{font-size:clamp(32px,4vw,46px)}
+a{color:inherit}img{display:block;width:100%;height:auto}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+section,header,footer{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+header{background:#b8492a;color:#fff;padding-block:22px clamp(28px,4vw,48px)}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;margin-bottom:clamp(20px,3vw,36px)}
+nav b{font-size:19px;margin-right:auto}nav a{padding:10px 0;text-underline-offset:4px}
+.lead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:16px 56px;align-items:end}
+.lead p{max-width:52ch}
+.court{margin-top:26px}.court svg{display:block;width:100%;height:clamp(280px,36vw,430px)}
+.court figcaption{font-size:14px;margin-top:10px}
+.top{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:14px 56px;align-items:end;margin-bottom:30px}
+.top p{max-width:58ch}.award{font-weight:650;margin-bottom:10px}
+.shot{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;font:inherit;color:inherit;text-align:left}
+.shot img{border-radius:4px}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.live{display:block;width:100%;aspect-ratio:16/9.8;border:0;background:#1b1c20}
+dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;margin:30px 0 28px}
+dt{font-weight:700;margin-bottom:4px}
+.go{display:inline-block;padding:13px 22px;border-radius:4px;font-weight:650;text-decoration:none}
+.go:hover{text-decoration:underline}.note{font-size:14px;margin-top:12px;max-width:70ch}
+#resorts{background:#eef2f8}#resorts h2{color:#7c2530}#resorts .go{background:#7c2530;color:#fff}
+#tennis{background:#26272c;color:#f3f2f0}#tennis .go{background:#d6ee4b;color:#1d1f12}
+#earth{background:#d8ceaa;color:#23202b}#earth .go{background:#23202b;color:#fff}
+.posters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.posters img{height:340px;object-fit:cover;object-position:top;border:1px solid #cfcaca}
+.posters h3{font-size:19px;margin:14px 0 4px}.posters p{font-size:16px}
+footer{background:#b8492a;color:#fff}footer .in{display:flex;flex-wrap:wrap;gap:16px 48px;align-items:center;justify-content:space-between}
+footer .go{background:#fff;color:#7d2c16}
+dialog{width:min(1400px,96vw);max-width:none;max-height:94vh;padding:0;border:0;background:#fff;overflow:auto}
+dialog::backdrop{background:#000b}
+dialog button{position:sticky;top:0;float:right;min-height:44px;padding:0 18px;border:0;background:#1d1a1a;color:#fff;font:inherit;cursor:pointer;z-index:1}
+@media(max-width:820px){.lead,.top,dl,.posters{grid-template-columns:minmax(0,1fr)}.posters img{height:300px}}
+@media(max-width:560px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="in">
+<nav><b>Jack Ritacco</b><a href="#resorts">Resorts</a><a href="#tennis">Tennis</a><a href="#earth">Planets</a><a href="#baseball">Baseball</a><a href="https://www.linkedin.com/in/jackritacco/">LinkedIn</a></nav>
+<div class="lead"><h1>Power BI reports that start with a question and end with a call</h1>
+<p>I'm a business intelligence analyst in Atlanta, Microsoft certified in Power BI (PL-300). Two of these reports were named Judges' Favorites in Microsoft's Dataviz contests. Three of them are live, so open one and click around.</p></div>
+<figure class="court"><svg id="chart" role="img" aria-label="Line chart. The Big 4's share of big men's tennis titles fell from 93% in 2015 to 7% in 2024, while the Next Gen's rose from 0% to 87%."></svg>
+<figcaption>Share of men's big titles won each year, from my tennis report. Big titles are the Grand Slams, Masters 1000s, Tour Finals and Olympics.</figcaption></figure>
+</div></header>
+<main>
+<section id="resorts"><div class="in">
+<div class="top"><div><p class="award">Judges' Favorite, Round 1, Power BI Dataviz World Championships 2027</p><h2>One great season isn't enough</h2></div>
+<p>A review of Pebble &amp; Pine, a 45-resort family brand, and a plan for its $145M budget. The brand and its data are fictional, supplied for the contest. Microsoft's judges said its title chart "<a href="https://community.fabric.microsoft.com/blog/community_blog/announcing-the-round-1-winners--power-bi-dataviz-world-champs--road-to-atlanta/5436974">caught every judge’s eye</a>."</p></div>
+<button class="shot"><img src="img/resorts.jpg" width="1140" height="665" alt="Pebble and Pine report page: headline figures, monthly occupancy by resort type, costs against revenue, and guest NPS by years since refresh"></button>
+<dl><div><dt>The question</dt><dd>The yearly totals look healthy. Where is the brand losing, and what should it fund first?</dd></div>
+<div><dt>What I built</dt><dd>A two-page report covering occupancy, guest satisfaction (NPS), costs and revenue, with an expected and a low scenario. It is designed for keyboard and screen-reader users.</dd></div>
+<div><dt>What I found</dt><dd>Resorts are 89% full in July and August, but not in the other ten months. Guests rate the oldest resorts lowest. I recommended seven projects for $124.2M, filling existing rooms before building more.</dd></div></dl>
+<a class="go" href="https://community.fabric.microsoft.com/discussions/pbi_contestsgallery/pebble--pine-one-great-season-isn%E2%80%99t-enough/5425990">Open the live resort report</a>
+</div></section>
+<section id="tennis"><div class="in">
+<div class="top"><div><p class="award">Judges' Favorite, Beginner category, Microsoft #PBI10 Dataviz Contest 2025, 150+ entries</p><h2>Changing of the guard</h2></div>
+<p>Ten seasons of men's professional tennis, from the reign of Federer, Nadal, Djokovic and Murray to the players who replaced them.</p></div>
+<iframe class="live" title="Changing of the Guard, interactive Power BI report" src="https://app.fabric.microsoft.com/view?r=eyJrIjoiYzI2NzU1ODMtMTNkZi00ODcwLThhYTUtOTNhYjJkYjJkZWI1IiwidCI6IjNkMTEzNGZjLTg0ODItNDM1OC04ZmEzLWJiMjBiYzVmNTAxYiIsImMiOjF9" loading="lazy" allowfullscreen></iframe>
+<dl><div><dt>The question</dt><dd>When did the Big 4 lose control of men's tennis, and how completely?</dd></div>
+<div><dt>What I built</dt><dd>A five-page report with player profiles, rankings and titles. Power Query combines ten seasons of match data, and DAX measures compare the eras.</dd></div>
+<div><dt>What I found</dt><dd>The Next Gen passed the Big 4 on big titles in 2021. By 2024 they won 87% of them and held all five top year-end rankings.</dd></div></dl>
+<a class="go" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiYzI2NzU1ODMtMTNkZi00ODcwLThhYTUtOTNhYjJkYjJkZWI1IiwidCI6IjNkMTEzNGZjLTg0ODItNDM1OC04ZmEzLWJiMjBiYzVmNTAxYiIsImMiOjF9">Open it full screen</a>
+<p class="note">Match data: Jeff Sackmann's ATP tennis repository, 2015 to 2024.</p>
+</div></section>
+<section id="earth"><div class="in">
+<div class="top"><div><p class="award">Entry, Power BI Dataviz World Championships 2027</p><h2>Where should the telescope look first?</h2></div>
+<p>A case file for choosing which planets deserve scarce telescope time, built on NASA's list of confirmed planets.</p></div>
+<div class="two"><button class="shot"><img src="img/earth-cover.jpg" width="1172" height="665" alt="Second Earth report cover, styled as a case folder with a chart of known planets by size and starlight"></button><button class="shot"><img src="img/earth-shortlist.jpg" width="1172" height="665" alt="Second Earth shortlist page ranking 12 planets by score"></button></div>
+<dl><div><dt>The question</dt><dd>Of 6,470 confirmed planets, which few are the best bets for a second Earth?</dd></div>
+<div><dt>What I built</dt><dd>A scoring model that ranks 12 targets and recounts the ranking five ways to see if it holds. It has color-blind views, screen-reader text and a file for each of 28 candidates.</dd></div>
+<div><dt>What I found</dt><dd>Look at TRAPPIST-1 first. The nearest candidates have only estimated sizes, so measuring Proxima Cen b is the most useful next step.</dd></div></dl>
+<a class="go" href="https://community.fabric.microsoft.com/discussions/pbi_contestsgallery/case-file-02-second-earth/5466178">Open the live planet report</a>
+</div></section>
+<section id="baseball"><div class="in">
+<div class="top"><div><p class="award">Personal project, March 2026</p><h2>What wins the World Baseball Classic?</h2></div>
+<p>Three dashboard posters on offense, players and rosters, built in Power BI with Baseball Reference data. Select one to read it full size.</p></div>
+<div class="posters">
+<div><button class="shot"><img src="img/baseball-offense.jpg" alt="Offense Wins Games poster, with runs per game plotted against win percentage"></button><h3>Offense wins games, mostly</h3><p>Teams that scored more won more. Yet finalists Venezuela and the United States ranked sixth and fifth in runs per game.</p></div>
+<div><button class="shot"><img src="img/baseball-players.jpg" alt="Star Performers poster, with a player spotlight and batting leaders"></button><h3>Star performers</h3><p>Shohei Ohtani led hitters with a 1.842 OPS. Minimums of 10 at-bats and 5 innings keep the comparison fair.</p></div>
+<div><button class="shot"><img src="img/baseball-rosters.jpg" alt="The Global Game poster, with domestic and foreign-born players by team"></button><h3>The global game</h3><p>Four teams were entirely homegrown, while about nine in ten of Italy's players were born abroad. Neither approach was a clear advantage.</p></div>
+</div></div></section>
+</main>
+<footer><div class="in"><h2>Have a question your data should answer?</h2><a class="go" href="https://www.linkedin.com/in/jackritacco/">Message me on LinkedIn</a></div></footer>
+<dialog id="zoom" aria-label="Full-size image"><button id="shut">Close</button><img id="big" alt=""></dialog>
+<script>{
+const B=[92.86,86.67,64.29,64.29,64.29,57.14,35.71,38.46,42.86,6.67],N=[0,0,14.29,21.43,21.43,28.57,57.14,46.15,57.14,86.67],s=document.getElementById('chart');
+const draw=()=>{const w=s.clientWidth,h=s.clientHeight,sm=w<620,l=14,r=sm?14:176,t=sm?48:26,b=38,x=i=>l+18+i*(w-l-r-36)/9,y=v=>h-b-10-v*(h-t-b-22)/100,p=a=>a.map((v,i)=>(i?'L':'M')+x(i)+' '+y(v)).join('');
+const c=(a,f)=>a.map((v,i)=>`<circle cx="${x(i)}" cy="${y(v)}" r="${i==0||i==9?7:4}" fill="${f}"/>`).join(''),T=(X,Y,m,f,a='start',z=16,k=700)=>`<text x="${X}" y="${Y}" fill="${f}" text-anchor="${a}" font-size="${z}" font-weight="${k}">${m}</text>`;
+const W=w-l-r,H=h-t-b,Y='#e3f56a';
+s.innerHTML=`<rect x="${l}" y="${t}" width="${W}" height="${H}" fill="#a23d20"/><g fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="3"><rect x="${l}" y="${t}" width="${W}" height="${H}"/><path d="M${l} ${t+H*.13}h${W}M${l} ${t+H*.87}h${W}M${l+W*.23} ${t+H*.13}v${H*.74}M${l+W*.77} ${t+H*.13}v${H*.74}M${l+W*.23} ${t+H/2}h${W*.54}M${l+W/2} ${t-8}v${H+16}"/></g>
+<path d="${p(B)}" fill="none" stroke="#fff" stroke-width="4"/><path d="${p(N)}" fill="none" stroke="${Y}" stroke-width="4"/>${c(B,'#fff')}${c(N,Y)}`+
+[0,3,6,9].map(i=>T(x(i),h-10,2015+i,'#fff',i==0?'start':i==9?'end':'middle',14,500)).join('')+
+(sm?T(l,20,'Big 4: 93% to 7%','#fff')+T(l,40,'Next Gen: 0% to 87%',Y):T(x(0)-6,y(92.86)+34,'93%','#fff','start',22)+T(w-r+14,y(6.67)+2,'Big 4, 7%','#fff','start',22)+T(w-r+14,y(86.67)+6,'Next Gen, 87%',Y,'start',20))};
+const ro=new ResizeObserver(draw);ro.observe(s);
+const d=document.getElementById('zoom'),g=document.getElementById('big');
+document.querySelectorAll('.shot').forEach(e=>{const i=e.querySelector('img');e.setAttribute('aria-label','Enlarge: '+i.alt);e.onclick=()=>{g.src=i.getAttribute('src');g.alt=i.alt;d.showModal();d.scrollTop=0}});
+document.getElementById('shut').onclick=()=>d.close();d.onclick=e=>{if(e.target==d)d.close()};
+}</script></body></html>
